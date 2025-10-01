@@ -1,0 +1,10 @@
+karbecca.auca.rw.view.TaskView$1
+karbecca.auca.rw.view.TaskView$8
+karbecca.auca.rw.view.TaskView$9
+karbecca.auca.rw.view.TaskView$6
+karbecca.auca.rw.view.TaskView$7
+karbecca.auca.rw.view.TaskView$4
+karbecca.auca.rw.view.TaskView
+karbecca.auca.rw.view.TaskView$5
+karbecca.auca.rw.view.TaskView$2
+karbecca.auca.rw.view.TaskView$3
